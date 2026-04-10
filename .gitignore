@@ -1,0 +1,17 @@
+# TypeScript build output
+out/
+*.tsbuildinfo
+
+# Dependencies
+node_modules/
+
+# VS Code package artifacts
+*.vsix
+
+# Editor / OS
+.vscode/
+.vscode-test/
+.DS_Store
+.idea/
+*.swp
+*.swo
